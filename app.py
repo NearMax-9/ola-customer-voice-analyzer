@@ -11,10 +11,14 @@ st.set_page_config(
     layout="wide"
 )
 
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
 @st.cache_resource
 def load_models():
-    aspect_model = joblib.load("/content/ola_aspect_model.pkl")
-    sentiment_model = joblib.load("/content/ola_sentiment_model.pkl")
+    aspect_model = joblib.load(BASE_DIR / "ola_aspect_model.pkl")
+    sentiment_model = joblib.load(BASE_DIR / "ola_sentiment_model.pkl")
     return aspect_model, sentiment_model
 
 aspect_model, sentiment_model = load_models()
