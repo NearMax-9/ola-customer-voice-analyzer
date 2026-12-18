@@ -1,0 +1,1911 @@
+Review_ID,Brand,Model,Platform,Group_ID,Predicted_Aspect,Predicted_Sentiment
+EVR0462,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0474,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Positive
+EVR0481,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Positive
+EVR0484,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR0510,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Build/Reliability,Positive
+EVR0937,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0939,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0940,Ather,450x,BikeWale,Ather|450x|BikeWale,Build/Reliability,Negative
+EVR0941,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1381,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Positive
+EVR1393,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1424,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Software/App,Positive
+EVR0381,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Build/Reliability,Positive
+EVR0389,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Positive
+EVR0396,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Positive
+EVR0844,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Negative
+EVR0882,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Build/Reliability,Negative
+EVR1292,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Build/Reliability,Positive
+EVR1302,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Negative
+EVR1320,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR1324,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR1352,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR1357,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Price/Value,Negative
+EVR1362,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Service,Positive
+EVR0294,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Other/Not about scooter,Positive
+EVR0300,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Positive
+EVR0308,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Positive
+EVR0312,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Price/Value,Positive
+EVR0812,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0813,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Software/App,Negative
+EVR0815,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Negative
+EVR0835,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Build/Reliability,Negative
+EVR0837,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Other/Not about scooter,Negative
+EVR1259,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Price/Value,Positive
+EVR1264,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Other/Not about scooter,Positive
+EVR1272,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR1280,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Positive
+EVR0189,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0212,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR0224,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Positive
+EVR0252,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR0269,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Software/App,Positive
+EVR0281,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Price/Value,Positive
+EVR0716,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0721,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0740,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0778,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Negative
+EVR0779,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0780,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR1152,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Neutral
+EVR1155,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1169,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR1201,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR1214,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+WEBNOV0003,OLA,S1 Pro (2025),ZigWheels,OLA|S1 Pro (2025)|ZigWheels,Range/Battery,Positive
+YTC0013,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0045,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0250,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0283,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0291,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0407,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0532,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0665,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0794,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1023,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1039,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC1083,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC1106,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1131,OLA,,YouTube,YT|rRbqOK19cM0,Service,Neutral
+YTC1241,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1285,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1550,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC2000,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2067,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2119,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC2266,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Neutral
+EVR0126,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0646,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR1093,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Build/Reliability,Negative
+EVR1096,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR0099,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0105,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0588,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1030,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Software/App,Negative
+EVR1033,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR1034,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1067,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR1077,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0013,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0023,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0038,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0076,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR0535,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0550,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Negative
+EVR0568,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Build/Reliability,Negative
+EVR0985,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0989,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Software/App,Negative
+EVR0990,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR1004,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR1013,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0460,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0464,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0470,Ather,450x,BikeWale,Ather|450x|BikeWale,Software/App,Positive
+EVR0473,Ather,450x,BikeWale,Ather|450x|BikeWale,Software/App,Positive
+EVR0477,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Positive
+EVR0482,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR0485,Ather,450x,BikeWale,Ather|450x|BikeWale,Build/Reliability,Positive
+EVR0486,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Positive
+EVR0491,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Positive
+EVR0497,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Software/App,Positive
+EVR0506,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Service,Positive
+EVR0511,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Service,Positive
+EVR0932,Ather,450x,Flipkart,Ather|450x|Flipkart,Build/Reliability,Negative
+EVR0947,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0954,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Range/Battery,Negative
+EVR1367,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR1369,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR1397,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1398,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Negative
+EVR1399,Ather,450x,BikeWale,Ather|450x|BikeWale,Build/Reliability,Positive
+EVR1400,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Positive
+EVR1411,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Positive
+EVR1412,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Software/App,Positive
+EVR1413,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Positive
+EVR1419,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Price/Value,Positive
+EVR1420,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Price/Value,Positive
+EVR1423,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Range/Battery,Positive
+WEBNOV0011,Ather,450X,ZigWheels,Ather|450X|ZigWheels,Range/Battery,Positive
+EVR0319,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0322,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0343,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0345,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0351,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0363,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Positive
+EVR0366,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0394,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Software/App,Positive
+EVR0400,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Build/Reliability,Positive
+EVR0405,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0442,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0444,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Price/Value,Positive
+EVR0446,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0852,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Negative
+EVR0853,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Price/Value,Negative
+EVR0867,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Negative
+EVR0875,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0891,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Negative
+EVR0905,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0923,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Negative
+EVR0928,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Price/Value,Negative
+EVR1310,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Negative
+EVR1323,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR1325,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR1326,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Negative
+EVR1331,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Price/Value,Positive
+EVR1356,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR1360,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0290,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Range/Battery,Positive
+EVR0299,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Positive
+EVR0301,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Positive
+EVR0302,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Positive
+EVR0305,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Positive
+EVR0808,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Build/Reliability,Negative
+EVR0821,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Negative
+EVR0822,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0824,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Negative
+EVR0827,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Software/App,Negative
+EVR1262,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Price/Value,Negative
+EVR1263,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Build/Reliability,Negative
+EVR1268,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Range/Battery,Positive
+EVR1274,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Positive
+EVR1275,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Positive
+EVR1283,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Negative
+EVR1289,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Price/Value,Positive
+EVR0153,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0159,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0198,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0209,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR0213,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Negative
+EVR0222,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Positive
+EVR0230,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR0241,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR0250,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR0262,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0282,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0742,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Negative
+EVR0743,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Negative
+EVR0750,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0767,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0771,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0785,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR1142,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Neutral
+EVR1174,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR1193,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR1198,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Neutral
+EVR1210,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+EVR1216,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+EVR1227,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Build/Reliability,Negative
+EVR1235,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Range/Battery,Negative
+EVR1236,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR1240,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Price/Value,Positive
+EVR1244,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR1248,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Service,Positive
+EVR1253,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Software/App,Positive
+EVR1254,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Build/Reliability,Negative
+WEBTRAIN0003,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Positive
+YTC0281,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0333,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0350,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0446,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0510,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Negative
+YTC0654,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0685,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC1058,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1073,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1167,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1219,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1304,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Positive
+YTC1379,OLA,,YouTube,YT|rRbqOK19cM0,Service,Neutral
+YTC1389,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC1458,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1499,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1507,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1580,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1616,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1800,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC2019,OLA,,YouTube,YT|uRC2JG765Vc,Range/Battery,Negative
+YTC2186,OLA,,YouTube,YT|bJoxIFWvYYM,Range/Battery,Negative
+YTC2345,OLA,,YouTube,YT|bJoxIFWvYYM,Build/Reliability,Neutral
+YTC2544,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Neutral
+YTC2569,OLA,,YouTube,YT|hfOt-GqghtM,Software/App,Negative
+YTC2651,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2687,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Neutral
+YTC2704,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2711,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+EVR0132,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0133,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0135,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR0141,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR0607,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Other/Not about scooter,Negative
+EVR0619,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0637,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0642,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0643,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0644,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0652,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0675,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0689,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0702,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0705,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR1080,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Service,Negative
+EVR1097,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR1099,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1102,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR1106,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1122,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0087,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0091,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0097,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0098,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR0113,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR0583,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR0592,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0597,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Build/Reliability,Negative
+EVR0599,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0605,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1031,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1036,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1044,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1045,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1047,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1055,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Build/Reliability,Negative
+EVR1062,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0024,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0028,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0046,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0061,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Positive
+EVR0071,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0083,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Build/Reliability,Positive
+EVR0085,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Positive
+EVR0515,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Negative
+EVR0517,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0524,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0526,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Other/Not about scooter,Negative
+EVR0537,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0543,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0546,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0551,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0567,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0574,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Build/Reliability,Negative
+EVR0578,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0958,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0964,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Price/Value,Positive
+EVR0972,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0976,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0982,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0997,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0999,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Other/Not about scooter,Negative
+EVR1009,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Negative
+EVR1016,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Negative
+WEBTRAIN0014,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Service,Negative
+EVR0447,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0448,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0449,Ather,450x,Flipkart,Ather|450x|Flipkart,Service,Positive
+EVR0450,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0451,Ather,450x,Flipkart,Ather|450x|Flipkart,Service,Positive
+EVR0452,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0454,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0455,Ather,450x,Flipkart,Ather|450x|Flipkart,Build/Reliability,Positive
+EVR0456,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0457,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0458,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0459,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR0461,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR0463,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR0465,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0467,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR0468,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR0469,Ather,450x,BikeWale,Ather|450x|BikeWale,Build/Reliability,Negative
+EVR0471,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Positive
+EVR0472,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0475,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR0476,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR0478,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR0479,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR0480,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR0483,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Negative
+EVR0487,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Positive
+EVR0488,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR0489,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Positive
+EVR0490,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Price/Value,Positive
+EVR0492,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Build/Reliability,Negative
+EVR0493,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Price/Value,Positive
+EVR0494,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Price/Value,Positive
+EVR0495,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Service,Positive
+EVR0496,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Other/Not about scooter,Positive
+EVR0498,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Price/Value,Positive
+EVR0499,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Price/Value,Positive
+EVR0500,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Build/Reliability,Positive
+EVR0501,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Range/Battery,Positive
+EVR0502,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Other/Not about scooter,Positive
+EVR0503,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Build/Reliability,Negative
+EVR0504,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Software/App,Positive
+EVR0505,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Range/Battery,Positive
+EVR0507,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Software/App,Positive
+EVR0508,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Price/Value,Positive
+EVR0509,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Other/Not about scooter,Positive
+EVR0929,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR0930,Ather,450x,Flipkart,Ather|450x|Flipkart,Price/Value,Negative
+EVR0931,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR0933,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Negative
+EVR0934,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Negative
+EVR0935,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0936,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0938,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0942,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0943,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Negative
+EVR0944,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Negative
+EVR0945,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0946,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Positive
+EVR0948,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR0949,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Negative
+EVR0950,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Positive
+EVR0951,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Service,Negative
+EVR0952,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Service,Negative
+EVR0953,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Service,Positive
+EVR0955,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Range/Battery,Positive
+EVR1365,Ather,450x,Flipkart,Ather|450x|Flipkart,Price/Value,Positive
+EVR1366,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR1370,Ather,450x,Flipkart,Ather|450x|Flipkart,Other/Not about scooter,Positive
+EVR1371,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR1372,Ather,450x,Flipkart,Ather|450x|Flipkart,Range/Battery,Positive
+EVR1374,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1375,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Negative
+EVR1376,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1377,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Negative
+EVR1378,Ather,450x,BikeWale,Ather|450x|BikeWale,Software/App,Negative
+EVR1379,Ather,450x,BikeWale,Ather|450x|BikeWale,Build/Reliability,Negative
+EVR1380,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1382,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1383,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Positive
+EVR1384,Ather,450x,BikeWale,Ather|450x|BikeWale,Price/Value,Negative
+EVR1385,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1386,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR1387,Ather,450x,BikeWale,Ather|450x|BikeWale,Service,Negative
+EVR1388,Ather,450x,BikeWale,Ather|450x|BikeWale,Software/App,Positive
+EVR1389,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1390,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1391,Ather,450x,BikeWale,Ather|450x|BikeWale,Software/App,Negative
+EVR1392,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Negative
+EVR1394,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR1395,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR1396,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1401,Ather,450x,BikeWale,Ather|450x|BikeWale,Build/Reliability,Negative
+EVR1402,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR1403,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1404,Ather,450x,BikeWale,Ather|450x|BikeWale,Range/Battery,Positive
+EVR1405,Ather,450x,BikeWale,Ather|450x|BikeWale,Other/Not about scooter,Positive
+EVR1406,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Other/Not about scooter,Positive
+EVR1407,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Other/Not about scooter,Negative
+EVR1408,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Negative
+EVR1409,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Build/Reliability,Positive
+EVR1410,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Other/Not about scooter,Positive
+EVR1414,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Build/Reliability,Positive
+EVR1415,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Build/Reliability,Negative
+EVR1416,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Other/Not about scooter,Positive
+EVR1417,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Service,Negative
+EVR1418,Ather,450x,BikeDekho,Ather|450x|BikeDekho,Range/Battery,Positive
+EVR1421,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Range/Battery,Positive
+EVR1422,Ather,Rizta,BikeWale,Ather|Rizta|BikeWale,Other/Not about scooter,Negative
+WEBNOV0009,Ather,450X,ZigWheels,Ather|450X|ZigWheels,Software/App,Positive
+WEBNOV0010,Ather,450X,ZigWheels,Ather|450X|ZigWheels,Software/App,Positive
+WEBNOV0012,Ather,450X,91Wheels,Ather|450X|91Wheels,Price/Value,Positive
+WEBNOV0013,Ather,450X,91Wheels,Ather|450X|91Wheels,Software/App,Positive
+WEBNOV0014,Ather,450X,91Wheels,Ather|450X|91Wheels,Build/Reliability,Positive
+WEBNOV0015,Ather,450X,91Wheels,Ather|450X|91Wheels,Price/Value,Positive
+WEBTRAIN0020,Ather,450X,Reddit,Ather|450X|Reddit,Range/Battery,Negative
+WEBTRAIN0021,Ather,450X,Reddit,Ather|450X|Reddit,Service,Negative
+WEBTRAIN0022,Ather,450X,Reddit,Ather|450X|Reddit,Range/Battery,Negative
+WEBTRAIN0023,Ather,450X,Reddit,Ather|450X|Reddit,Service,Negative
+WEBTRAIN0024,Ather,450X,Reddit,Ather|450X|Reddit,Range/Battery,Positive
+EVR0313,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0314,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0315,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0316,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0317,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Service,Positive
+EVR0318,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0320,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Build/Reliability,Positive
+EVR0321,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0323,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0324,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Negative
+EVR0325,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0326,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0327,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0328,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0329,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Software/App,Positive
+EVR0330,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0331,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Positive
+EVR0332,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0333,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0334,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0335,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0336,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Range/Battery,Negative
+EVR0337,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0338,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Service,Positive
+EVR0339,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0340,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Build/Reliability,Neutral
+EVR0341,Bajaj,Chetak(2024),Flipkart,Bajaj|Chetak(2024)|Flipkart,Other/Not about scooter,Positive
+EVR0342,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0344,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0346,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Range/Battery,Positive
+EVR0347,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Build/Reliability,Positive
+EVR0348,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Service,Negative
+EVR0349,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0350,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0352,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Positive
+EVR0353,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0354,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0355,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0356,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR0357,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Positive
+EVR0358,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR0359,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Positive
+EVR0360,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Positive
+EVR0361,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR0362,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR0364,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0365,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Positive
+EVR0367,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Positive
+EVR0368,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Positive
+EVR0369,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR0370,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Negative
+EVR0371,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Other/Not about scooter,Positive
+EVR0372,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Price/Value,Neutral
+EVR0373,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Price/Value,Positive
+EVR0374,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Range/Battery,Positive
+EVR0375,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Build/Reliability,Positive
+EVR0376,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Other/Not about scooter,Positive
+EVR0377,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Other/Not about scooter,Positive
+EVR0378,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Other/Not about scooter,Positive
+EVR0379,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Range/Battery,Positive
+EVR0380,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Other/Not about scooter,Positive
+EVR0382,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Range/Battery,Positive
+EVR0383,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Build/Reliability,Positive
+EVR0384,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Other/Not about scooter,Negative
+EVR0385,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0386,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Positive
+EVR0387,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0388,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Positive
+EVR0390,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Positive
+EVR0391,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Negative
+EVR0392,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Positive
+EVR0393,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Build/Reliability,Positive
+EVR0395,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0397,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0398,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0399,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Positive
+EVR0401,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0402,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Positive
+EVR0403,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR0404,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Price/Value,Positive
+EVR0406,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0407,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0408,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0409,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Positive
+EVR0410,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0411,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0412,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0413,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0414,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0415,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0416,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0417,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Positive
+EVR0418,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0419,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Negative
+EVR0420,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0421,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0422,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0423,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0424,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0425,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Positive
+EVR0426,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Positive
+EVR0427,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0428,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0429,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0430,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0431,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0432,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0433,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR0434,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0435,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Range/Battery,Positive
+EVR0436,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Range/Battery,Positive
+EVR0437,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Negative
+EVR0438,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0439,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0440,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0441,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0443,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Software/App,Positive
+EVR0445,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Positive
+EVR0842,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Range/Battery,Negative
+EVR0843,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Negative
+EVR0845,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Negative
+EVR0846,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Service,Negative
+EVR0847,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Range/Battery,Positive
+EVR0848,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Positive
+EVR0849,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Range/Battery,Positive
+EVR0850,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR0851,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Range/Battery,Positive
+EVR0854,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Service,Negative
+EVR0855,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Negative
+EVR0856,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0857,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR0858,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0859,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Negative
+EVR0860,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0861,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR0862,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Negative
+EVR0863,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0864,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0865,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0866,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0868,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR0869,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0870,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR0871,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Software/App,Negative
+EVR0872,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0873,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR0874,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0876,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR0877,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Negative
+EVR0878,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0879,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR0880,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR0881,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Service,Negative
+EVR0883,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Range/Battery,Negative
+EVR0884,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0885,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0886,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0887,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Negative
+EVR0888,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0889,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Negative
+EVR0890,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0892,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Price/Value,Negative
+EVR0893,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0894,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Negative
+EVR0895,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Build/Reliability,Negative
+EVR0896,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Negative
+EVR0897,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0898,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Build/Reliability,Negative
+EVR0899,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Build/Reliability,Negative
+EVR0900,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR0901,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Negative
+EVR0902,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0903,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0904,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Negative
+EVR0906,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Service,Negative
+EVR0907,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0908,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0909,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Service,Negative
+EVR0910,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0911,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0912,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Service,Negative
+EVR0913,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Negative
+EVR0914,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR0915,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Negative
+EVR0916,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Negative
+EVR0917,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Service,Negative
+EVR0918,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Price/Value,Negative
+EVR0919,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR0920,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Range/Battery,Negative
+EVR0921,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Build/Reliability,Negative
+EVR0922,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Range/Battery,Positive
+EVR0924,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Build/Reliability,Negative
+EVR0925,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Range/Battery,Negative
+EVR0926,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Software/App,Negative
+EVR0927,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Negative
+EVR1291,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Range/Battery,Positive
+EVR1293,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Positive
+EVR1294,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Range/Battery,Positive
+EVR1295,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Range/Battery,Neutral
+EVR1296,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Positive
+EVR1297,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Range/Battery,Positive
+EVR1298,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Positive
+EVR1299,Bajaj,Chetak(2025),Flipkart,Bajaj|Chetak(2025)|Flipkart,Other/Not about scooter,Positive
+EVR1300,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR1301,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Range/Battery,Positive
+EVR1303,Bajaj,Chetak(2025),BikeWale,Bajaj|Chetak(2025)|BikeWale,Other/Not about scooter,Positive
+EVR1304,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR1305,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Positive
+EVR1306,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR1307,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR1308,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR1309,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR1311,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Negative
+EVR1312,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Positive
+EVR1313,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR1314,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR1315,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Positive
+EVR1316,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Positive
+EVR1317,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Positive
+EVR1318,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Range/Battery,Positive
+EVR1319,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR1321,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Service,Negative
+EVR1322,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Price/Value,Positive
+EVR1327,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Build/Reliability,Negative
+EVR1328,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Software/App,Negative
+EVR1329,Bajaj,Chetak(2024),BikeWale,Bajaj|Chetak(2024)|BikeWale,Other/Not about scooter,Negative
+EVR1330,Bajaj,Chetak(2025),BikeDekho,Bajaj|Chetak(2025)|BikeDekho,Price/Value,Positive
+EVR1332,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Negative
+EVR1333,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR1334,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR1335,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Build/Reliability,Positive
+EVR1336,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Negative
+EVR1337,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Positive
+EVR1338,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Positive
+EVR1339,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Other/Not about scooter,Negative
+EVR1340,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Service,Negative
+EVR1341,Bajaj,Chetak(2024),BikeDekho,Bajaj|Chetak(2024)|BikeDekho,Range/Battery,Positive
+EVR1342,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Positive
+EVR1343,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Build/Reliability,Neutral
+EVR1344,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR1346,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR1347,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Negative
+EVR1348,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR1349,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR1350,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR1351,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR1353,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Price/Value,Positive
+EVR1354,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Price/Value,Positive
+EVR1355,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Other/Not about scooter,Positive
+EVR1358,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Negative
+EVR1359,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Price/Value,Positive
+EVR1361,Bajaj,Chetak(2024),Amazon,Bajaj|Chetak(2024)|Amazon,Range/Battery,Positive
+EVR1363,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Other/Not about scooter,Negative
+EVR1364,Bajaj,Chetak(2025),Amazon,Bajaj|Chetak(2025)|Amazon,Range/Battery,Positive
+WEBNOV0007,Bajaj,Chetak 3501,ZigWheels,Bajaj|Chetak 3501|ZigWheels,Range/Battery,Negative
+WEBNOV0008,Bajaj,Chetak,ZigWheels,Bajaj|Chetak|ZigWheels,Price/Value,Positive
+WEBTRAIN0016,Bajaj,Chetak 3502,BikeWale,Bajaj|Chetak 3502|BikeWale,Range/Battery,Negative
+WEBTRAIN0017,Bajaj,Chetak,BikeWale,Bajaj|Chetak|BikeWale,Service,Negative
+WEBTRAIN0018,Bajaj,Chetak,BikeWale,Bajaj|Chetak|BikeWale,Service,Negative
+WEBTRAIN0019,Bajaj,Chetak,BikeWale,Bajaj|Chetak|BikeWale,Range/Battery,Positive
+EVR0291,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Other/Not about scooter,Positive
+EVR0292,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Service,Positive
+EVR0293,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Service,Positive
+EVR0295,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Range/Battery,Positive
+EVR0296,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Other/Not about scooter,Positive
+EVR0297,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Negative
+EVR0298,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Positive
+EVR0303,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Positive
+EVR0304,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Positive
+EVR0306,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Positive
+EVR0307,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Positive
+EVR0309,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Other/Not about scooter,Positive
+EVR0310,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Other/Not about scooter,Positive
+EVR0311,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Positive
+EVR0805,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Range/Battery,Negative
+EVR0806,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Build/Reliability,Negative
+EVR0807,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Service,Negative
+EVR0809,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Range/Battery,Negative
+EVR0810,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Other/Not about scooter,Positive
+EVR0811,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Build/Reliability,Negative
+EVR0814,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Negative
+EVR0816,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Price/Value,Negative
+EVR0817,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0818,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0819,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0820,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Negative
+EVR0823,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Negative
+EVR0825,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Positive
+EVR0826,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Negative
+EVR0828,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Negative
+EVR0829,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0830,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Negative
+EVR0831,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Negative
+EVR0832,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Service,Negative
+EVR0833,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR0834,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Other/Not about scooter,Negative
+EVR0836,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Service,Negative
+EVR0838,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Negative
+EVR0839,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Build/Reliability,Negative
+EVR0840,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Other/Not about scooter,Negative
+EVR0841,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Negative
+EVR1255,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Price/Value,Negative
+EVR1256,Hero,Optima CX,BikeWale,Hero|Optima CX|BikeWale,Price/Value,Positive
+EVR1257,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Other/Not about scooter,Negative
+EVR1258,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Price/Value,Positive
+EVR1260,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Range/Battery,Positive
+EVR1261,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Price/Value,Negative
+EVR1265,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Build/Reliability,Negative
+EVR1266,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Price/Value,Positive
+EVR1267,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Range/Battery,Positive
+EVR1269,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Other/Not about scooter,Positive
+EVR1270,Hero,Photon,BikeWale,Hero|Photon|BikeWale,Service,Positive
+EVR1271,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Positive
+EVR1273,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Range/Battery,Negative
+EVR1276,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Price/Value,Positive
+EVR1277,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Positive
+EVR1278,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Build/Reliability,Negative
+EVR1279,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Positive
+EVR1281,Hero,Optima CX,BikeDekho,Hero|Optima CX|BikeDekho,Other/Not about scooter,Negative
+EVR1282,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Negative
+EVR1284,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Positive
+EVR1285,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Range/Battery,Positive
+EVR1286,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Build/Reliability,Negative
+EVR1287,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Build/Reliability,Negative
+EVR1288,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Price/Value,Positive
+EVR1290,Hero,Photon,BikeDekho,Hero|Photon|BikeDekho,Build/Reliability,Negative
+EVR0147,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Software/App,Neutral
+EVR0148,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0149,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0150,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Positive
+EVR0151,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0152,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0155,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0156,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0157,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0158,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0162,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0163,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0164,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Positive
+EVR0165,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Positive
+EVR0166,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0167,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Positive
+EVR0168,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0169,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0170,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0171,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0172,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0173,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Service,Negative
+EVR0174,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0175,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Negative
+EVR0176,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0177,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0178,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0179,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0180,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0181,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Negative
+EVR0182,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0183,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0184,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0185,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0186,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0187,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0188,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0190,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR0191,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Range/Battery,Positive
+EVR0192,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0193,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Range/Battery,Negative
+EVR0194,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0195,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Software/App,Positive
+EVR0196,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0197,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0199,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Build/Reliability,Positive
+EVR0200,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR0201,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR0202,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR0203,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0204,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR0205,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Negative
+EVR0206,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR0207,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Positive
+EVR0208,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Positive
+EVR0210,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR0211,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Positive
+EVR0214,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Positive
+EVR0215,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Software/App,Positive
+EVR0216,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Positive
+EVR0217,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Positive
+EVR0218,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Positive
+EVR0219,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR0220,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR0221,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR0223,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Software/App,Negative
+EVR0225,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0226,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Software/App,Positive
+EVR0227,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR0228,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0229,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0231,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Range/Battery,Negative
+EVR0232,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR0233,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Range/Battery,Negative
+EVR0234,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Range/Battery,Positive
+EVR0235,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Range/Battery,Positive
+EVR0236,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Negative
+EVR0237,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR0238,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Software/App,Positive
+EVR0239,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Positive
+EVR0240,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0242,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Software/App,Negative
+EVR0243,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR0244,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+EVR0245,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Price/Value,Positive
+EVR0246,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Build/Reliability,Positive
+EVR0247,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+EVR0248,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR0249,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Price/Value,Positive
+EVR0251,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Build/Reliability,Positive
+EVR0253,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Range/Battery,Negative
+EVR0254,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0255,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0256,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR0257,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Service,Positive
+EVR0258,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR0259,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0260,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0261,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Service,Positive
+EVR0263,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Service,Positive
+EVR0264,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Range/Battery,Positive
+EVR0265,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Service,Positive
+EVR0266,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Service,Negative
+EVR0267,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Build/Reliability,Positive
+EVR0268,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Build/Reliability,Negative
+EVR0270,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0271,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Range/Battery,Positive
+EVR0272,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Software/App,Positive
+EVR0273,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Range/Battery,Positive
+EVR0274,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0275,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Price/Value,Positive
+EVR0276,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Negative
+EVR0277,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0278,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0279,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR0280,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Negative
+EVR0283,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Price/Value,Positive
+EVR0284,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Price/Value,Positive
+EVR0285,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Build/Reliability,Positive
+EVR0286,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR0287,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR0288,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR0289,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR0717,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Negative
+EVR0718,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Negative
+EVR0719,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0720,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0722,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Negative
+EVR0723,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Negative
+EVR0724,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Neutral
+EVR0725,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR0726,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0727,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Negative
+EVR0728,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Negative
+EVR0729,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Service,Negative
+EVR0730,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0731,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Positive
+EVR0732,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Negative
+EVR0733,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0734,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0735,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR0736,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0737,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0738,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0739,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0741,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0744,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0745,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0746,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0747,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0748,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR0749,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0751,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0752,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR0753,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR0754,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0755,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0756,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0757,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0758,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0759,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0760,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0761,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0762,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR0763,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR0764,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR0765,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR0766,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Neutral
+EVR0768,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0769,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0770,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0772,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0773,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0774,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Negative
+EVR0775,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0776,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0777,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0781,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0782,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0783,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0784,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR0786,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Negative
+EVR0787,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Software/App,Negative
+EVR0788,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR0789,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Negative
+EVR0790,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Negative
+EVR0791,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR0792,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR0793,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR0794,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Build/Reliability,Negative
+EVR0795,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR0796,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR0797,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Range/Battery,Negative
+EVR0798,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Service,Negative
+EVR0799,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Negative
+EVR0800,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Service,Negative
+EVR0801,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Negative
+EVR0802,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Price/Value,Positive
+EVR0803,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Negative
+EVR0804,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Build/Reliability,Negative
+EVR1132,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Neutral
+EVR1133,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1134,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1135,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR1136,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR1137,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1138,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Positive
+EVR1139,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1140,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Negative
+EVR1141,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Price/Value,Negative
+EVR1143,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Software/App,Positive
+EVR1144,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Neutral
+EVR1145,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Build/Reliability,Neutral
+EVR1146,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR1147,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR1148,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1149,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1150,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR1151,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1153,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Neutral
+EVR1154,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Neutral
+EVR1156,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1157,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1158,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Range/Battery,Positive
+EVR1159,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR1160,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR1161,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Negative
+EVR1162,OLA,S1 X Gen 2,Flipkart,OLA|S1 X Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR1163,OLA,S1 Pro Gen 2,Flipkart,OLA|S1 Pro Gen 2|Flipkart,Other/Not about scooter,Positive
+EVR1164,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Positive
+EVR1165,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1166,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1167,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1168,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Positive
+EVR1170,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR1171,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Positive
+EVR1172,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1173,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Positive
+EVR1175,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Positive
+EVR1176,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Software/App,Negative
+EVR1177,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR1178,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR1179,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR1180,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Build/Reliability,Negative
+EVR1181,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Negative
+EVR1182,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Price/Value,Negative
+EVR1183,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR1184,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR1185,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR1186,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR1187,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Negative
+EVR1188,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Service,Negative
+EVR1189,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Neutral
+EVR1190,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Range/Battery,Positive
+EVR1191,OLA,S1 Pro Gen 2,BikeWale,OLA|S1 Pro Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1192,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR1194,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Positive
+EVR1195,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Positive
+EVR1196,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Range/Battery,Positive
+EVR1197,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR1199,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Price/Value,Positive
+EVR1200,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR1202,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Service,Negative
+EVR1203,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1204,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Build/Reliability,Negative
+EVR1205,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Software/App,Negative
+EVR1206,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Other/Not about scooter,Positive
+EVR1207,OLA,S1 X Gen 2,BikeWale,OLA|S1 X Gen 2|BikeWale,Software/App,Negative
+EVR1208,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+EVR1209,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR1211,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR1212,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Software/App,Negative
+EVR1213,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Software/App,Negative
+EVR1215,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR1217,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Service,Negative
+EVR1218,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Price/Value,Positive
+EVR1219,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR1220,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Software/App,Positive
+EVR1221,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Software/App,Positive
+EVR1222,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Software/App,Positive
+EVR1223,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+EVR1224,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Software/App,Positive
+EVR1225,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Build/Reliability,Negative
+EVR1226,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR1228,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR1229,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR1230,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Build/Reliability,Positive
+EVR1231,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR1232,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Software/App,Negative
+EVR1233,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR1234,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Price/Value,Positive
+EVR1237,OLA,S1 Pro Gen 2,BikeDekho,OLA|S1 Pro Gen 2|BikeDekho,Range/Battery,Positive
+EVR1238,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Other/Not about scooter,Positive
+EVR1239,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Build/Reliability,Positive
+EVR1241,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Range/Battery,Negative
+EVR1242,OLA,S1 X Gen 2,BikeDekho,OLA|S1 X Gen 2|BikeDekho,Service,Positive
+EVR1243,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Range/Battery,Negative
+EVR1245,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Range/Battery,Positive
+EVR1246,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Service,Negative
+EVR1247,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Negative
+EVR1249,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR1250,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Build/Reliability,Positive
+EVR1251,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+EVR1252,OLA,S1 Air,BikeDekho,OLA|S1 Air|BikeDekho,Other/Not about scooter,Positive
+WEBNOV0001,OLA,S1 Pro Gen 2,Other,OLA|S1 Pro Gen 2|Other,Other/Not about scooter,Negative
+WEBNOV0002,OLA,S1 Pro (2025),ZigWheels,OLA|S1 Pro (2025)|ZigWheels,Other/Not about scooter,Positive
+WEBNOV0004,OLA,S1 Pro (2025),ZigWheels,OLA|S1 Pro (2025)|ZigWheels,Price/Value,Positive
+WEBNOV0005,OLA,S1 Pro (2025),ZigWheels,OLA|S1 Pro (2025)|ZigWheels,Service,Negative
+WEBTRAIN0001,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Negative
+WEBTRAIN0002,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+WEBTRAIN0004,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Other/Not about scooter,Positive
+WEBTRAIN0005,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Positive
+WEBTRAIN0006,OLA,S1 Air,BikeWale,OLA|S1 Air|BikeWale,Range/Battery,Negative
+WEBTRAIN0007,OLA,S1 X 4 kWh,BikeWale,OLA|S1 X 4 kWh|BikeWale,Service,Negative
+WEBTRAIN0008,OLA,S1 X 4 kWh,BikeWale,OLA|S1 X 4 kWh|BikeWale,Range/Battery,Positive
+WEBTRAIN0025,OLA,S1 Pro Gen 1,Reddit,OLA|S1 Pro Gen 1|Reddit,Service,Negative
+YTC0002,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0006,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0017,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0022,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0035,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0047,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Positive
+YTC0049,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0053,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0057,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Negative
+YTC0061,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0067,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Positive
+YTC0068,OLA,,YouTube,YT|AOnT0JUazWo,Service,Positive
+YTC0069,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0071,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0073,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0076,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0080,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0089,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0096,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0120,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0130,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0142,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0147,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0156,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0161,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0167,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0171,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0172,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Positive
+YTC0173,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Positive
+YTC0174,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0189,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0193,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Positive
+YTC0200,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0202,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0211,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0222,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0223,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0232,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0246,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0252,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Negative
+YTC0253,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Positive
+YTC0258,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0269,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0273,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0274,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0277,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0278,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0279,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0284,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0285,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0295,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0309,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0318,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0330,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0334,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Negative
+YTC0339,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0340,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0348,OLA,,YouTube,YT|AOnT0JUazWo,Service,Neutral
+YTC0351,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0355,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0357,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0360,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0363,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0376,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0377,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0391,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0399,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0402,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0408,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0409,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Positive
+YTC0427,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0434,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0436,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0438,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0453,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0460,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0472,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0473,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Positive
+YTC0478,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0483,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0485,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0490,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0493,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0500,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0517,OLA,,YouTube,YT|AOnT0JUazWo,Service,Positive
+YTC0520,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0527,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Positive
+YTC0541,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0542,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0543,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0564,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0566,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0568,OLA,,YouTube,YT|AOnT0JUazWo,Software/App,Positive
+YTC0581,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0589,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0592,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0596,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0599,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0601,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0608,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0628,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0630,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0638,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0639,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0641,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0646,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0647,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0655,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0657,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Positive
+YTC0659,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0668,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0673,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0675,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Positive
+YTC0683,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0684,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0690,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0691,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0692,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0696,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0698,OLA,,YouTube,YT|AOnT0JUazWo,Price/Value,Negative
+YTC0701,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0702,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0710,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0713,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0715,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0717,OLA,,YouTube,YT|AOnT0JUazWo,Build/Reliability,Negative
+YTC0724,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0725,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0728,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0734,OLA,,YouTube,YT|AOnT0JUazWo,Other/Not about scooter,Negative
+YTC0737,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0741,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0744,OLA,,YouTube,YT|AOnT0JUazWo,Range/Battery,Negative
+YTC0749,OLA,,YouTube,YT|AOnT0JUazWo,Service,Negative
+YTC0759,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0768,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC0775,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0780,OLA,,YouTube,YT|rRbqOK19cM0,Price/Value,Negative
+YTC0781,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC0785,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC0788,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0789,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0790,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0799,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC0801,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC0809,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC0812,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC0814,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Positive
+YTC0819,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC0843,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC0860,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0864,OLA,,YouTube,YT|rRbqOK19cM0,Price/Value,Negative
+YTC0872,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0881,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0882,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC0884,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0901,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC0907,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC0918,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC0925,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC0926,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0951,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC0973,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0974,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC0981,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC0996,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC0997,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1003,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Positive
+YTC1010,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1018,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1026,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1027,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1034,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1046,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1072,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1074,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1077,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1080,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1089,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1091,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1094,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1098,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1100,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC1102,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1120,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1130,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1138,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1140,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1168,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1171,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1177,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1192,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1200,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1208,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1212,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1214,OLA,,YouTube,YT|rRbqOK19cM0,Service,Neutral
+YTC1215,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1216,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1226,OLA,,YouTube,YT|rRbqOK19cM0,Price/Value,Positive
+YTC1227,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1237,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1240,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1252,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1265,OLA,,YouTube,YT|rRbqOK19cM0,Service,Neutral
+YTC1272,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1291,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1296,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1303,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1311,OLA,,YouTube,YT|rRbqOK19cM0,Build/Reliability,Negative
+YTC1321,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1330,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1332,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1337,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1339,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1343,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1344,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1368,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1369,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1384,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1387,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1397,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1399,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1401,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1402,OLA,,YouTube,YT|rRbqOK19cM0,Service,Neutral
+YTC1404,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1405,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1417,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1432,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1433,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1438,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC1449,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1460,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1470,OLA,,YouTube,YT|rRbqOK19cM0,Price/Value,Negative
+YTC1481,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1483,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Positive
+YTC1487,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1488,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1489,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1493,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1510,OLA,,YouTube,YT|rRbqOK19cM0,Software/App,Negative
+YTC1511,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1516,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1526,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Positive
+YTC1529,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1544,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1546,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1556,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1558,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1559,OLA,,YouTube,YT|rRbqOK19cM0,Price/Value,Positive
+YTC1571,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1572,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1573,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1579,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1589,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1594,OLA,,YouTube,YT|rRbqOK19cM0,Price/Value,Negative
+YTC1597,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1604,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1610,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1611,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1612,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1614,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1618,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1624,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1634,OLA,,YouTube,YT|rRbqOK19cM0,Service,Negative
+YTC1637,OLA,,YouTube,YT|rRbqOK19cM0,Range/Battery,Negative
+YTC1643,OLA,,YouTube,YT|rRbqOK19cM0,Other/Not about scooter,Negative
+YTC1652,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC1665,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Positive
+YTC1669,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1689,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1690,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1722,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1724,OLA,,YouTube,YT|uRC2JG765Vc,Software/App,Negative
+YTC1725,OLA,,YouTube,YT|uRC2JG765Vc,Range/Battery,Negative
+YTC1736,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1748,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1804,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1809,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1816,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1821,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1822,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1824,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC1833,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1836,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1844,OLA,,YouTube,YT|uRC2JG765Vc,Price/Value,Negative
+YTC1859,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1865,OLA,,YouTube,YT|uRC2JG765Vc,Range/Battery,Negative
+YTC1879,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1880,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1884,OLA,,YouTube,YT|uRC2JG765Vc,Software/App,Negative
+YTC1902,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1918,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC1921,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC1945,OLA,,YouTube,YT|uRC2JG765Vc,Software/App,Negative
+YTC1959,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1963,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC1969,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC1973,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC2015,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC2027,OLA,,YouTube,YT|uRC2JG765Vc,Build/Reliability,Negative
+YTC2031,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC2052,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2072,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2078,OLA,,YouTube,YT|uRC2JG765Vc,Service,Negative
+YTC2109,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2122,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2123,OLA,,YouTube,YT|uRC2JG765Vc,Other/Not about scooter,Negative
+YTC2148,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2149,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2160,OLA,,YouTube,YT|bJoxIFWvYYM,Software/App,Negative
+YTC2163,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2167,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2203,OLA,,YouTube,YT|bJoxIFWvYYM,Software/App,Negative
+YTC2211,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2218,OLA,,YouTube,YT|bJoxIFWvYYM,Build/Reliability,Negative
+YTC2224,OLA,,YouTube,YT|bJoxIFWvYYM,Build/Reliability,Negative
+YTC2225,OLA,,YouTube,YT|bJoxIFWvYYM,Software/App,Positive
+YTC2235,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2246,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2248,OLA,,YouTube,YT|bJoxIFWvYYM,Range/Battery,Positive
+YTC2250,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2253,OLA,,YouTube,YT|bJoxIFWvYYM,Price/Value,Positive
+YTC2257,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2269,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2270,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2274,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2284,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2291,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2292,OLA,,YouTube,YT|bJoxIFWvYYM,Price/Value,Negative
+YTC2297,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2308,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2317,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2325,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2343,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2344,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2350,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2358,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2360,OLA,,YouTube,YT|bJoxIFWvYYM,Range/Battery,Negative
+YTC2361,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2365,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2366,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2375,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2378,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2381,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2383,OLA,,YouTube,YT|bJoxIFWvYYM,Service,Negative
+YTC2391,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2393,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2404,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2406,OLA,,YouTube,YT|bJoxIFWvYYM,Other/Not about scooter,Negative
+YTC2412,OLA,,YouTube,YT|rEOx2SDIv7c,Price/Value,Negative
+YTC2416,OLA,,YouTube,YT|rEOx2SDIv7c,Service,Negative
+YTC2418,OLA,,YouTube,YT|rEOx2SDIv7c,Range/Battery,Negative
+YTC2420,OLA,,YouTube,YT|rEOx2SDIv7c,Service,Negative
+YTC2446,OLA,,YouTube,YT|rEOx2SDIv7c,Service,Negative
+YTC2450,OLA,,YouTube,YT|rEOx2SDIv7c,Service,Negative
+YTC2451,OLA,,YouTube,YT|rEOx2SDIv7c,Service,Negative
+YTC2453,OLA,,YouTube,YT|rEOx2SDIv7c,Other/Not about scooter,Negative
+YTC2455,OLA,,YouTube,YT|rEOx2SDIv7c,Service,Negative
+YTC2456,OLA,,YouTube,YT|rEOx2SDIv7c,Other/Not about scooter,Negative
+YTC2458,OLA,,YouTube,YT|rEOx2SDIv7c,Build/Reliability,Negative
+YTC2461,OLA,,YouTube,YT|rEOx2SDIv7c,Price/Value,Negative
+YTC2491,OLA,,YouTube,YT|hfOt-GqghtM,Range/Battery,Negative
+YTC2493,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2516,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2532,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2541,OLA,,YouTube,YT|hfOt-GqghtM,Range/Battery,Negative
+YTC2550,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2551,OLA,,YouTube,YT|hfOt-GqghtM,Service,Neutral
+YTC2555,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Neutral
+YTC2565,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2566,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2576,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Positive
+YTC2583,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2590,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2591,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2601,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2602,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2611,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2633,OLA,,YouTube,YT|hfOt-GqghtM,Range/Battery,Negative
+YTC2641,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2642,OLA,,YouTube,YT|hfOt-GqghtM,Price/Value,Negative
+YTC2645,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2646,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2650,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2653,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2655,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Neutral
+YTC2656,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2657,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2658,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2664,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2674,OLA,,YouTube,YT|hfOt-GqghtM,Range/Battery,Negative
+YTC2677,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2678,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Neutral
+YTC2684,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2686,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2695,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2696,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2699,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2703,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2705,OLA,,YouTube,YT|hfOt-GqghtM,Other/Not about scooter,Negative
+YTC2707,OLA,,YouTube,YT|hfOt-GqghtM,Build/Reliability,Negative
+YTC2710,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2712,OLA,,YouTube,YT|hfOt-GqghtM,Service,Negative
+YTC2720,OLA,,YouTube,YT|hfOt-GqghtM,Service,Neutral
+EVR0117,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Other/Not about scooter,Positive
+EVR0118,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0119,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Other/Not about scooter,Negative
+EVR0120,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0121,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Build/Reliability,Negative
+EVR0122,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR0123,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0124,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Service,Positive
+EVR0125,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0127,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0128,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0129,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0130,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0131,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR0134,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0136,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Positive
+EVR0137,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Positive
+EVR0138,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0139,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0140,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Positive
+EVR0142,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Positive
+EVR0143,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Positive
+EVR0144,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR0145,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0146,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR0608,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR0609,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR0610,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Service,Negative
+EVR0611,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR0612,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR0613,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR0614,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0615,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0616,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0617,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0618,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0620,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0621,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0622,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0623,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0624,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0625,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0626,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0627,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0628,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0629,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0630,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0631,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0632,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0633,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0634,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0635,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Software/App,Negative
+EVR0636,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0638,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0639,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0640,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0641,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0645,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0647,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0648,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0649,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0650,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0651,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0653,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0654,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0655,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0656,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0657,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0658,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0659,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0660,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0661,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Software/App,Negative
+EVR0662,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0663,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0664,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0665,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0666,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0667,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0668,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0669,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0670,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0671,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0672,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0673,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0674,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0676,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0677,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0678,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0679,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0680,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0681,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0682,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0683,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0684,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0685,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0686,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0687,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0688,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0690,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0691,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0692,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0693,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0694,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0695,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0696,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0697,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0698,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0699,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0700,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0701,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR0703,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0704,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0706,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR0707,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR0708,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR0709,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR0710,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0711,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0712,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0713,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Positive
+EVR0714,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR0715,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR1081,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1082,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1083,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1084,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1085,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1086,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Build/Reliability,Negative
+EVR1087,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1088,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Service,Negative
+EVR1089,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Build/Reliability,Negative
+EVR1090,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Positive
+EVR1091,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Neutral
+EVR1092,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Range/Battery,Negative
+EVR1094,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Build/Reliability,Positive
+EVR1095,Pure EV,ETrance Neo,BikeWale,Pure EV|ETrance Neo|BikeWale,Other/Not about scooter,Positive
+EVR1098,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Service,Negative
+EVR1100,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1101,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR1103,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1104,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1105,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1107,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1108,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1109,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR1110,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1111,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR1112,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1113,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1114,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1115,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR1116,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1117,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Price/Value,Negative
+EVR1118,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Negative
+EVR1119,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR1120,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1121,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR1123,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Range/Battery,Positive
+EVR1124,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1125,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR1126,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1127,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Negative
+EVR1128,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Build/Reliability,Negative
+EVR1129,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR1130,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR1131,Pure EV,EPluto,BikeWale,Pure EV|EPluto|BikeWale,Other/Not about scooter,Positive
+EVR0088,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0089,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0090,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0092,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0093,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR0094,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Negative
+EVR0095,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0096,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0100,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0101,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0102,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0103,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0104,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR0106,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0107,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR0108,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0109,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0110,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR0111,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR0112,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0114,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR0115,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR0116,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0582,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Negative
+EVR0584,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR0585,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR0586,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0587,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Negative
+EVR0589,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0590,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Negative
+EVR0591,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0593,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0594,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR0595,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0596,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0598,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR0600,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0601,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0602,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0603,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0604,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR0606,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1019,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1020,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1021,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1022,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1023,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1024,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1025,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1026,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR1027,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Software/App,Negative
+EVR1028,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1029,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Build/Reliability,Negative
+EVR1032,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1035,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1037,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR1038,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1039,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1040,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1041,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Neutral
+EVR1042,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1043,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1046,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR1048,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1049,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1050,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1051,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1052,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1053,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Negative
+EVR1054,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1056,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Negative
+EVR1057,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1058,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1059,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1060,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR1061,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1063,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1064,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1065,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Price/Value,Positive
+EVR1066,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1068,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1069,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1070,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1071,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR1072,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1073,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Build/Reliability,Negative
+EVR1074,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1075,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1076,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Range/Battery,Positive
+EVR1078,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Service,Positive
+EVR1079,Revolt,RV400,BikeWale,Revolt|RV400|BikeWale,Other/Not about scooter,Positive
+EVR0001,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0002,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0003,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0004,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0005,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0006,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0007,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Price/Value,Positive
+EVR0008,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0009,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0010,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Build/Reliability,Positive
+EVR0011,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0012,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0014,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0015,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0016,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0017,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0018,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Build/Reliability,Positive
+EVR0019,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0020,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0021,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0022,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0025,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Build/Reliability,Positive
+EVR0026,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0027,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0029,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0030,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0031,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0032,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0033,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Build/Reliability,Positive
+EVR0034,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0035,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0036,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0037,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0039,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0040,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0041,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0042,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0043,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0044,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0045,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0047,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0048,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0049,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Positive
+EVR0050,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0051,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0052,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0053,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0054,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0055,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Positive
+EVR0056,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Positive
+EVR0057,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Positive
+EVR0058,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0059,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0060,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0062,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0063,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0064,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Positive
+EVR0065,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0066,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Negative
+EVR0067,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0068,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Other/Not about scooter,Positive
+EVR0069,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0070,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0072,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Positive
+EVR0073,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0074,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Other/Not about scooter,Positive
+EVR0075,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Positive
+EVR0077,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR0078,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR0079,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR0080,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Positive
+EVR0081,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Positive
+EVR0082,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Negative
+EVR0084,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Positive
+EVR0086,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Positive
+EVR0512,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0513,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Service,Negative
+EVR0514,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Service,Negative
+EVR0516,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Negative
+EVR0518,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0519,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0520,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Software/App,Negative
+EVR0521,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0522,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0523,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0525,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0527,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0528,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0529,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0530,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Negative
+EVR0531,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Other/Not about scooter,Negative
+EVR0532,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0533,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0534,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0536,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0538,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Negative
+EVR0539,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0540,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0541,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0542,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0544,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0545,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0547,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0548,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Software/App,Negative
+EVR0549,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0552,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0553,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0554,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0555,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0556,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0557,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0558,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Negative
+EVR0559,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0560,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Negative
+EVR0561,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Negative
+EVR0562,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0563,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0564,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0565,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0566,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Negative
+EVR0569,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Build/Reliability,Negative
+EVR0570,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0571,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Negative
+EVR0572,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Build/Reliability,Negative
+EVR0573,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0575,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0576,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0577,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0579,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0580,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR0581,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Positive
+EVR0956,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0957,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Negative
+EVR0959,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Price/Value,Positive
+EVR0960,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Negative
+EVR0961,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0962,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0963,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Build/Reliability,Negative
+EVR0965,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Range/Battery,Positive
+EVR0966,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Service,Negative
+EVR0967,TVS,IQube,Flipkart,TVS|IQube|Flipkart,Other/Not about scooter,Positive
+EVR0968,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Software/App,Negative
+EVR0969,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0970,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0971,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0973,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0974,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0975,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0977,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0978,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0979,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0980,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Positive
+EVR0981,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0983,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Other/Not about scooter,Positive
+EVR0984,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0986,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0987,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Negative
+EVR0988,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0991,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0992,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR0993,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0994,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Service,Negative
+EVR0995,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Price/Value,Negative
+EVR0996,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Build/Reliability,Negative
+EVR0998,TVS,IQube,BikeWale,TVS|IQube|BikeWale,Range/Battery,Positive
+EVR1000,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Positive
+EVR1001,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR1002,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Software/App,Positive
+EVR1003,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Negative
+EVR1005,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR1006,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR1007,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Positive
+EVR1008,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Build/Reliability,Positive
+EVR1010,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Negative
+EVR1011,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Price/Value,Positive
+EVR1012,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Positive
+EVR1014,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Positive
+EVR1015,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Range/Battery,Negative
+EVR1017,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Service,Negative
+EVR1018,TVS,IQube,BikeDekho,TVS|IQube|BikeDekho,Other/Not about scooter,Negative
+WEBNOV0006,TVS,iQube,ZigWheels,TVS|iQube|ZigWheels,Price/Value,Positive
+WEBTRAIN0009,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Price/Value,Negative
+WEBTRAIN0010,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Service,Negative
+WEBTRAIN0011,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Other/Not about scooter,Negative
+WEBTRAIN0012,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Range/Battery,Negative
+WEBTRAIN0013,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Service,Negative
+WEBTRAIN0015,TVS,iQube,BikeWale,TVS|iQube|BikeWale,Price/Value,Negative
