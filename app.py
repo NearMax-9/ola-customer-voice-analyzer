@@ -4,322 +4,555 @@ import pandas as pd
 import joblib
 import plotly.express as px
 from pathlib import Path
-from io import BytesIO
 from datetime import datetime
+from io import BytesIO
 
-# --------------------------------------------------
-# PAGE CONFIGURATION
-# --------------------------------------------------
+# ==================================================
+# 1. CONFIGURATION
+# ==================================================
+
 st.set_page_config(
-    page_title="VOLT AI | Ola Customer Intelligence",
+    page_title="VOLT AI | Customer Intelligence",
     page_icon="⚡",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="collapsed"
 )
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent
 
-# --------------------------------------------------
-# DESIGN
-# --------------------------------------------------
+# ==================================================
+# 2. LIGHT AUTOMOTIVE DESIGN
+# ==================================================
+
 st.markdown("""
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'DM Sans', sans-serif;
+}
+
 .stApp {
-    background: linear-gradient(135deg,#0b1020 0%,#111a32 55%,#17152e 100%);
-    color: #f4f6ff;
+    background: #F7F8FA;
+    color: #243447;
 }
-section[data-testid="stSidebar"] {
-    background: #10182b;
-    border-right: 1px solid #293858;
+
+header[data-testid="stHeader"] {
+    background: #F7F8FA;
 }
-h1,h2,h3 { color: #f4f6ff !important; }
-p, label, span { color: #d7def0; }
-.hero {
-    padding: 30px;
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    color: #183B56 !important;
+    font-weight: 700 !important;
+}
+
+p, label {
+    color: #536477;
+}
+
+div[data-testid="stRadio"] > div {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+div[data-testid="stRadio"] label {
+    background: white;
+    border: 1px solid #DFE5EC;
     border-radius: 22px;
-    background: linear-gradient(110deg,#173e76,#542a83,#8a315e);
-    margin-bottom: 22px;
-    border: 1px solid #5575b7;
+    padding: 8px 15px;
+    color: #183B56 !important;
 }
-.hero h1 {font-size: 38px; margin: 0;}
-.hero p {font-size: 16px; color: #e4eaff;}
+
+div[data-testid="stRadio"] label:hover {
+    background: #EAF3FC;
+}
+
+.hero {
+    background: linear-gradient(110deg,#DDEAF5,#EEF2F7,#E8E2F5);
+    border-radius: 24px;
+    padding: 42px;
+    margin: 12px 0 26px 0;
+    border: 1px solid #E0E7EF;
+}
+
+.hero-tag {
+    color: #2878B9;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    color: #183B56;
+    font-size: 43px;
+    font-weight: 800;
+    line-height: 1.12;
+    margin-top: 14px;
+}
+
+.hero-sub {
+    color: #52677D;
+    font-size: 16px;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.feature-card {
+    background: white;
+    border: 1px solid #E2E8EF;
+    border-radius: 18px;
+    padding: 23px;
+    min-height: 155px;
+    box-shadow: 0 5px 20px rgba(32,55,80,.035);
+}
+
 .metric-card {
-    background: linear-gradient(145deg,#1c2b49,#202044);
-    border: 1px solid #394d78;
-    padding: 20px;
-    border-radius: 16px;
-    min-height: 115px;
-}
-.metric-label {color:#aebfe0;font-size:13px;}
-.metric-value {color:white;font-size:30px;font-weight:800;}
-.metric-note {color:#91e7d0;font-size:12px;}
-.panel {
-    background: #17223b;
-    border: 1px solid #344566;
+    background: white;
+    border: 1px solid #E0E7EF;
     border-radius: 16px;
     padding: 20px;
+    box-shadow: 0 4px 15px rgba(32,55,80,.04);
 }
-.stButton>button {
-    background: linear-gradient(90deg,#377dff,#8a4dff);
-    color: white;
-    border: 0;
-    border-radius: 10px;
+
+.metric-label {
+    color: #718096;
+    font-size: 12px;
     font-weight: 700;
-    min-height: 42px;
+    letter-spacing: .6px;
 }
-.stButton>button:hover {border:1px solid #b8caff;color:white;}
-div[data-testid="stFileUploader"] {
-    background:#182440;
-    border-radius:12px;
+
+.metric-value {
+    color: #183B56;
+    font-size: 29px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+.metric-note {
+    color: #3786BD;
+    font-size: 12px;
+}
+
+.section-tag {
+    color: #3286BD;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.stButton > button {
+    background: #1E6FA8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 700;
+}
+
+.stButton > button:hover {
+    background: #164F7B;
+    color: white;
+}
+
+textarea {
+    background: white !important;
+    border-radius: 12px !important;
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid #E1E7EE;
+    border-radius: 12px;
+}
+
+hr {
+    border-color: #E1E7EE;
+}
+
+.small-note {
+    color: #8190A0;
+    font-size: 12px;
 }
 </style>
 """, unsafe_allow_html=True)
 
-# --------------------------------------------------
-# LOAD MODELS AND HISTORICAL DATA
-# --------------------------------------------------
+
+# ==================================================
+# 3. LOAD PROJECT FILES
+# ==================================================
+
 @st.cache_resource
 def load_models():
-    aspect = joblib.load(BASE_DIR / "ola_aspect_model.pkl")
-    sentiment = joblib.load(BASE_DIR / "ola_sentiment_model.pkl")
+    aspect = joblib.load(BASE / "ola_aspect_model.pkl")
+    sentiment = joblib.load(BASE / "ola_sentiment_model.pkl")
     return aspect, sentiment
 
 @st.cache_data
 def load_history():
-    path = BASE_DIR / "ola_dashboard_data.csv"
-    return pd.read_csv(path)
+    return pd.read_csv(BASE / "ola_dashboard_data.csv")
 
 try:
     aspect_model, sentiment_model = load_models()
     history = load_history()
-    models_ready = True
 except Exception as e:
-    models_ready = False
-    history = pd.DataFrame()
-    st.error(f"Could not load project files: {e}")
+    st.error(f"Unable to load project files: {e}")
     st.stop()
 
-# --------------------------------------------------
-# DATA HELPERS
-# --------------------------------------------------
-ASPECTS = [
-    "Service",
-    "Range/Battery",
-    "Build/Reliability",
-    "Software/App",
-    "Price/Value",
-    "Other/Not about scooter"
-]
 
-def priority_for(aspect, sentiment, review):
-    text = review.lower()
+# ==================================================
+# 4. HELPER FUNCTIONS
+# ==================================================
 
-    critical_words = [
-        "fire", "smoke", "accident", "brake failure",
-        "not starting", "breakdown", "unsafe", "stranded"
-    ]
-    high_words = [
-        "battery failure", "motor failure", "repeated",
-        "dead", "stopped working", "not working"
-    ]
-
-    if any(word in text for word in critical_words):
-        return "Critical", 5
-    if any(word in text for word in high_words):
-        return "High", 4
-    if sentiment == "Negative" and aspect in [
-        "Service", "Build/Reliability", "Range/Battery"
-    ]:
-        return "High", 4
-    if sentiment == "Negative":
-        return "Medium", 3
-    return "Low", 1
-
-def card(label, value, note):
-    st.markdown(
-        f"""
-        <div class="metric-card">
-            <div class="metric-label">{label}</div>
-            <div class="metric-value">{value}</div>
-            <div class="metric-note">{note}</div>
-        </div>
-        """,
-        unsafe_allow_html=True
-    )
-
-def heading(title, subtitle):
-    st.markdown(f"## {title}")
-    st.caption(subtitle)
-
-# --------------------------------------------------
-# SIDEBAR NAVIGATION
-# --------------------------------------------------
-with st.sidebar:
-    st.markdown("# ⚡ VOLT AI")
-    st.caption("OLA ELECTRIC | CUSTOMER INTELLIGENCE")
-    st.divider()
-
-    page = st.radio(
-        "NAVIGATION",
-        [
-            "Overview",
-            "Live Review Analyzer",
-            "Historical Results",
-            "Negative Reviews",
-            "Pain-point Intelligence",
-            "Competitor Analysis",
-            "Training & Model Lab",
-            "Strategic Recommendations"
-        ]
-    )
-
-    st.divider()
-    st.caption("GROUP 9 | MARKETING ANALYTICS USING AI")
-    st.caption("Academic prototype")
-
-# --------------------------------------------------
-# PAGE 1: OVERVIEW
-# --------------------------------------------------
-if page == "Overview":
-    st.markdown("""
-    <div class="hero">
-        <h1>⚡ VOLT AI</h1>
-        <p>Turn customer voices into smarter product and marketing decisions.</p>
-        <p>OLA ELECTRIC | CUSTOMER INTELLIGENCE PLATFORM</p>
+def metric_card(label, value, note):
+    st.markdown(f"""
+    <div class="metric-card">
+        <div class="metric-label">{label}</div>
+        <div class="metric-value">{value}</div>
+        <div class="metric-note">{note}</div>
     </div>
     """, unsafe_allow_html=True)
 
+
+def priority_result(aspect, sentiment, review):
+    text = review.lower()
+
+    critical_terms = [
+        "fire", "smoke", "brake failure",
+        "accident", "unsafe", "overheating"
+    ]
+
+    high_terms = [
+        "battery failure", "motor failure",
+        "breakdown", "stopped working",
+        "stranded", "not starting"
+    ]
+
+    if any(term in text for term in critical_terms):
+        return "Critical", 5
+
+    if any(term in text for term in high_terms):
+        return "High", 4
+
+    if sentiment == "Negative" and aspect in [
+        "Service", "Range/Battery", "Build/Reliability"
+    ]:
+        return "High", 4
+
+    if sentiment == "Negative":
+        return "Medium", 3
+
+    return "Low", 1
+
+
+def recommendation(aspect):
+    actions = {
+        "Service":
+            "Investigate service-centre turnaround time, complaint resolution and repeat visits.",
+
+        "Range/Battery":
+            "Investigate real-world range expectations, battery performance and charging experience.",
+
+        "Build/Reliability":
+            "Examine product quality, component failures and recurring reliability complaints.",
+
+        "Software/App":
+            "Investigate application stability, connectivity and software update experience.",
+
+        "Price/Value":
+            "Study ownership cost, pricing communication and perceived customer value.",
+
+        "Other/Not about scooter":
+            "Review the comment manually to determine its relevance to the scooter."
+    }
+
+    return actions.get(aspect, "Investigate the customer complaint.")
+
+
+# ==================================================
+# 5. TOP NAVIGATION
+# ==================================================
+
+st.markdown("""
+<div style="display:flex;justify-content:space-between;
+align-items:center;padding:5px 0 15px 0;">
+    <div>
+        <div style="font-size:29px;font-weight:800;color:#183B56;">
+            VOLT <span style="color:#318CE7;">AI.</span>
+        </div>
+        <div style="font-size:10px;letter-spacing:2px;color:#718096;">
+            CUSTOMER INTELLIGENCE
+        </div>
+    </div>
+    <div style="font-size:12px;color:#718096;font-weight:700;">
+        OLA ELECTRIC | MARKETING ANALYTICS
+    </div>
+</div>
+""", unsafe_allow_html=True)
+
+st.divider()
+
+pages = [
+    "Home",
+    "Customer Analyzer",
+    "Pain Points",
+    "Customer Insights",
+    "Competitors",
+    "Research Lab",
+    "Recommendations"
+]
+
+page = st.radio(
+    "Navigation",
+    pages,
+    horizontal=True,
+    label_visibility="collapsed"
+)
+
+st.divider()
+
+
+# ==================================================
+# PAGE 1: HOME
+# ==================================================
+
+if page == "Home":
+
+    st.markdown("""
+    <div class="hero">
+        <div class="hero-tag">CUSTOMER INTELLIGENCE PLATFORM</div>
+        <div class="hero-title">
+            Every ride tells a story.<br>
+            Every review reveals an opportunity.
+        </div>
+        <p class="hero-sub">
+            Understand customer experiences, identify product
+            flaws and transform feedback into smarter business
+            and marketing decisions.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
+
+    # Optional product image supplied by the project team
+    image_path = BASE / "ola_hero.jpg"
+
+    if image_path.exists():
+        st.image(str(image_path), use_container_width=True)
+    else:
+        st.info(
+            "Add an official Ola scooter photograph named "
+            "'ola_hero.jpg' to your GitHub repository to display "
+            "the full-width product hero image here."
+        )
+
     total = len(history)
-    negative = (history["Predicted_Sentiment"] == "Negative").sum()
-    positive = (history["Predicted_Sentiment"] == "Positive").sum()
-    negative_share = negative / total * 100 if total else 0
-    brands = history["Brand"].nunique() if "Brand" in history else 0
+    negative = (
+        history["Predicted_Sentiment"] == "Negative"
+    ).sum()
 
-    a,b,c,d = st.columns(4)
-    with a: card("REVIEWS ANALYSED", f"{total:,}", "Historical dataset")
-    with b: card("NEGATIVE PREDICTIONS", f"{negative:,}", f"{negative_share:.1f}% of sample")
-    with c: card("POSITIVE PREDICTIONS", f"{positive:,}", "Historical model output")
-    with d: card("BRANDS COVERED", str(brands), "Brands in dataset")
+    positive = (
+        history["Predicted_Sentiment"] == "Positive"
+    ).sum()
 
-    st.markdown("### Customer voice at a glance")
+    brands = history["Brand"].nunique()
 
-    left,right = st.columns(2)
+    st.markdown("### Customer intelligence at a glance")
 
-    with left:
-        counts = history["Predicted_Sentiment"].value_counts().reset_index()
-        counts.columns = ["Sentiment","Reviews"]
-        fig = px.pie(
-            counts, names="Sentiment", values="Reviews",
-            hole=.58, title="Predicted sentiment distribution",
-            color="Sentiment",
-            color_discrete_map={
-                "Positive":"#26c6a0",
-                "Negative":"#ff5577",
-                "Neutral":"#f5b942"
-            }
-        )
-        st.plotly_chart(fig, use_container_width=True)
+    a, b, c, d = st.columns(4)
 
-    with right:
-        counts = history["Predicted_Aspect"].value_counts().reset_index()
-        counts.columns = ["Pain Point","Reviews"]
-        fig = px.bar(
-            counts, x="Pain Point", y="Reviews",
-            color="Reviews", title="Reviews by predicted pain point",
-            color_continuous_scale="Plasma"
-        )
-        fig.update_layout(xaxis_tickangle=-25)
-        st.plotly_chart(fig, use_container_width=True)
+    with a:
+        metric_card("REVIEWS ANALYSED", f"{total:,}", "Historical dataset")
 
-    st.info(
-        "These are model-generated predictions on the historical sample, "
-        "not independently verified market-wide customer satisfaction figures."
-    )
+    with b:
+        metric_card("NEGATIVE PREDICTIONS", f"{negative:,}",
+                    "Historical model output")
+
+    with c:
+        metric_card("POSITIVE PREDICTIONS", f"{positive:,}",
+                    "Historical model output")
+
+    with d:
+        metric_card("BRANDS COVERED", brands, "Dataset coverage")
 
     st.markdown("### Explore the platform")
+
+    a, b, c = st.columns(3)
+
+    with a:
+        st.markdown("""
+        <div class="feature-card">
+            <h3>01 | Customer Voice</h3>
+            <p>Analyse individual customer comments and
+            understand their concerns.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with b:
+        st.markdown("""
+        <div class="feature-card">
+            <h3>02 | Research Lab</h3>
+            <p>Explore dataset preparation, model training
+            and evaluation.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with c:
+        st.markdown("""
+        <div class="feature-card">
+            <h3>03 | Business Insights</h3>
+            <p>Explore historical trends, competitor patterns
+            and strategic priorities.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    st.markdown("### Historical sentiment")
+
+    sentiment_counts = (
+        history["Predicted_Sentiment"]
+        .value_counts()
+        .reset_index()
+    )
+
+    sentiment_counts.columns = ["Sentiment", "Reviews"]
+
+    fig = px.pie(
+        sentiment_counts,
+        names="Sentiment",
+        values="Reviews",
+        hole=.55,
+        color="Sentiment",
+        color_discrete_map={
+            "Positive": "#36B98A",
+            "Negative": "#E66B79",
+            "Neutral": "#E9B44C"
+        }
+    )
+
+    st.plotly_chart(fig, use_container_width=True)
+
+    st.caption(
+        "Historical values represent model predictions, "
+        "not verified market-wide customer satisfaction."
+    )
+
+
+# ==================================================
+# PAGE 2: CUSTOMER ANALYZER
+# ==================================================
+
+elif page == "Customer Analyzer":
+
+    st.markdown('<div class="section-tag">LIVE CUSTOMER INTELLIGENCE</div>',
+                unsafe_allow_html=True)
+
+    st.title("What is the customer saying?")
     st.write(
-        "Use Live Review Analyzer to assess a new customer comment, "
-        "or explore historical insights, competitor comparisons and model evaluation."
+        "Paste a customer comment. Our prototype will identify "
+        "its primary pain point, sentiment and preliminary action priority."
     )
 
-# --------------------------------------------------
-# PAGE 2: LIVE REVIEW ANALYZER
-# --------------------------------------------------
-elif page == "Live Review Analyzer":
-    heading(
-        "Live Customer Review Analyzer",
-        "Paste an individual customer comment to identify its likely pain point and sentiment."
-    )
-
-    st.markdown('<div class="panel">', unsafe_allow_html=True)
     review = st.text_area(
-        "Paste customer feedback here",
-        height=170,
-        placeholder="Example: My Ola scooter has good performance, but the service centre has not resolved my battery issue for two weeks..."
+        "Customer feedback",
+        height=180,
+        placeholder=(
+            "Example: I purchased the Ola S1 Pro because of its "
+            "impressive range. However, the battery performance "
+            "has reduced, and the service centre has not resolved "
+            "my complaint..."
+        )
     )
-    st.caption("You can analyse one review at a time.")
-    analyse = st.button("⚡ Analyse Customer Voice", use_container_width=True)
-    st.markdown("</div>", unsafe_allow_html=True)
 
-    if analyse:
+    if st.button("Analyse Customer Review", use_container_width=True):
+
         if not review.strip():
-            st.warning("Please paste a customer review first.")
+            st.warning("Please enter a customer review.")
+
         else:
             aspect = aspect_model.predict([review])[0]
             sentiment = sentiment_model.predict([review])[0]
-            priority, score = priority_for(aspect, sentiment, review)
 
-            st.session_state["last_review"] = {
+            priority, score = priority_result(
+                aspect, sentiment, review
+            )
+
+            st.session_state["analysis"] = {
                 "Review": review,
                 "Aspect": aspect,
                 "Sentiment": sentiment,
                 "Priority": priority,
-                "Priority Score": score,
-                "Date": datetime.now().strftime("%d %b %Y, %I:%M %p")
+                "Score": score,
+                "Date": datetime.now().strftime(
+                    "%d %b %Y, %I:%M %p"
+                )
             }
 
-    if "last_review" in st.session_state:
-        result = st.session_state["last_review"]
+    if "analysis" in st.session_state:
+
+        result = st.session_state["analysis"]
 
         st.divider()
-        st.markdown("### Analysis result")
+        st.markdown("### Analysis results")
 
-        a,b,c = st.columns(3)
-        with a: card("PREDICTED PAIN POINT", result["Aspect"], "Model classification")
-        with b: card("SENTIMENT", result["Sentiment"], "Model classification")
-        with c: card("ACTION PRIORITY", result["Priority"], "Rule-based screening")
+        a, b, c = st.columns(3)
+
+        with a:
+            metric_card("PRIMARY PAIN POINT",
+                        result["Aspect"], "Predicted category")
+
+        with b:
+            metric_card("SENTIMENT",
+                        result["Sentiment"], "Predicted sentiment")
+
+        with c:
+            metric_card("ACTION PRIORITY",
+                        result["Priority"], "Preliminary screening")
 
         st.markdown("### Customer comment")
-        st.markdown(f'<div class="panel">{result["Review"]}</div>', unsafe_allow_html=True)
 
-        st.markdown("### Recommended next action")
+        st.info(result["Review"])
 
-        recommendations = {
-            "Service": "Investigate service turnaround time, complaint resolution and service-centre experience.",
-            "Range/Battery": "Review real-world range complaints, battery diagnostics and charging experience.",
-            "Build/Reliability": "Investigate recurring component failures and product quality concerns.",
-            "Software/App": "Review app stability, connectivity, software bugs and update experience.",
-            "Price/Value": "Assess customer value perception, pricing communication and ownership costs.",
-            "Other/Not about scooter": "Review the comment manually to identify whether it is relevant to the scooter."
-        }
+        st.markdown("### Recommended business action")
 
-        st.info(recommendations.get(result["Aspect"], "Review the customer complaint."))
+        st.write(recommendation(result["Aspect"]))
+
+        st.markdown("### Priority explanation")
+
+        if result["Priority"] == "Critical":
+            st.error(
+                "Potential safety-related language detected. "
+                "Escalate through the official safety process."
+            )
+        elif result["Priority"] == "High":
+            st.warning(
+                "This complaint deserves prompt investigation."
+            )
+        elif result["Priority"] == "Medium":
+            st.info(
+                "Review the complaint and assess whether similar "
+                "issues are recurring."
+            )
+        else:
+            st.success(
+                "No high-priority complaint was identified by "
+                "the preliminary screening rules."
+            )
+
+        st.markdown("### Scooter model reference")
 
         st.caption(
-            "Priority is a preliminary rule-based screening score, not a validated "
-            "safety assessment. Critical safety-related complaints must be escalated "
-            "through the company's official safety process."
+            "Select the model mentioned by the customer. "
+            "The current text models do not reliably identify "
+            "the exact scooter variant automatically."
         )
 
-        # Optional model selection: do not infer a scooter model from aspect/sentiment.
-        st.markdown("### Scooter model reference")
-        st.write(
-            "The review model does not identify the exact scooter variant. "
-            "Select the model mentioned by the customer to view its official product reference."
-        )
-
-        scooter = st.selectbox(
-            "Select the model mentioned in the review",
+        model = st.selectbox(
+            "Select scooter model",
             [
                 "Not specified",
                 "Ola S1 Pro",
@@ -329,181 +562,183 @@ elif page == "Live Review Analyzer":
             ]
         )
 
-        if scooter != "Not specified":
-            st.markdown(f"**Selected model: {scooter}**")
-            st.link_button(
-                "View official Ola product information",
-                "https://www.olaelectric.com/s1pro-gen3"
-                if "Pro" in scooter else
-                "https://www.olaelectric.com/s1x-gen3"
+        if model != "Not specified":
+
+            st.write(f"Selected model: **{model}**")
+
+            product_image = st.file_uploader(
+                "Upload the correct model image (optional)",
+                type=["jpg", "jpeg", "png"],
+                key="product_image"
             )
 
-            uploaded_image = st.file_uploader(
-                "Optional: upload the correct scooter image for this review",
-                type=["png","jpg","jpeg"],
-                key="scooter_image"
-            )
-            if uploaded_image:
-                st.image(uploaded_image, caption=scooter, use_container_width=True)
+            if product_image:
+                st.image(
+                    product_image,
+                    caption=model,
+                    use_container_width=True
+                )
 
-        if st.button("Clear current analysis"):
-            del st.session_state["last_review"]
+        st.caption(
+            "Priority is a rule-based screening indicator, not "
+            "a validated severity or safety assessment. "
+            "Human review is required."
+        )
+
+        if st.button("Clear analysis"):
+            del st.session_state["analysis"]
             st.rerun()
 
-# --------------------------------------------------
-# PAGE 3: HISTORICAL RESULTS
-# --------------------------------------------------
-elif page == "Historical Results":
-    heading(
-        "Historical Customer Results",
-        "Explore the existing 1,910 model-analysed records."
+
+# ==================================================
+# PAGE 3: PAIN POINTS
+# ==================================================
+
+elif page == "Pain Points":
+
+    st.markdown('<div class="section-tag">PRODUCT EXPERIENCE</div>',
+                unsafe_allow_html=True)
+
+    st.title("Where are customers experiencing friction?")
+    st.write(
+        "Explore predicted issue volume and negative sentiment rates."
     )
 
-    df = history.copy()
-
-    if "Brand" in df:
-        selected_brand = st.multiselect(
-            "Filter by brand",
-            sorted(df["Brand"].dropna().unique()),
-            default=[]
-        )
-        if selected_brand:
-            df = df[df["Brand"].isin(selected_brand)]
-
-    if "Predicted_Aspect" in df:
-        selected_aspect = st.multiselect(
-            "Filter by pain point",
-            sorted(df["Predicted_Aspect"].dropna().unique()),
-            default=[]
-        )
-        if selected_aspect:
-            df = df[df["Predicted_Aspect"].isin(selected_aspect)]
-
-    st.write(f"Showing {len(df):,} records")
-
-    st.dataframe(df, use_container_width=True, height=450)
-
-    st.download_button(
-        "Download filtered historical results",
-        df.to_csv(index=False).encode("utf-8"),
-        "Ola_Filtered_Historical_Results.csv",
-        "text/csv"
-    )
-
-# --------------------------------------------------
-# PAGE 4: NEGATIVE REVIEWS
-# --------------------------------------------------
-elif page == "Negative Reviews":
-    heading(
-        "Negative Review Intelligence",
-        "Explore records predicted as negative and identify recurring issue categories."
-    )
-
-    neg = history[
-        history["Predicted_Sentiment"].astype(str).str.lower() == "negative"
+    df = history[
+        history["Predicted_Aspect"]
+        != "Other/Not about scooter"
     ].copy()
 
-    a,b = st.columns(2)
-    with a: card("NEGATIVE PREDICTIONS", f"{len(neg):,}", "Historical sample")
-    with b:
-        share = len(neg)/len(history)*100 if len(history) else 0
-        card("NEGATIVE SHARE", f"{share:.1f}%", "Within this dataset")
-
-    aspect_counts = neg["Predicted_Aspect"].value_counts().reset_index()
-    aspect_counts.columns = ["Pain Point","Negative Reviews"]
-
-    fig = px.bar(
-        aspect_counts, x="Pain Point", y="Negative Reviews",
-        color="Negative Reviews", color_continuous_scale="Reds",
-        title="Negative predictions by pain point"
-    )
-    st.plotly_chart(fig, use_container_width=True)
-
-    if "Brand" in neg:
-        st.markdown("### Negative predictions by brand")
-        brand_counts = neg["Brand"].value_counts().reset_index()
-        brand_counts.columns = ["Brand","Negative Reviews"]
-        fig = px.bar(
-            brand_counts, x="Brand", y="Negative Reviews",
-            color="Negative Reviews", color_continuous_scale="Reds"
-        )
-        st.plotly_chart(fig, use_container_width=True)
-
-    st.markdown("### Negative prediction records")
-    st.dataframe(neg, use_container_width=True)
-
-    st.caption(
-        "The historical prediction file does not contain original review text. "
-        "These records can be explored by metadata, but individual complaint wording "
-        "requires a source file containing the original comments."
-    )
-
-# --------------------------------------------------
-# PAGE 5: PAIN-POINT INTELLIGENCE
-# --------------------------------------------------
-elif page == "Pain-point Intelligence":
-    heading(
-        "Pain-point Intelligence",
-        "Compare the volume and negative prediction rate across customer issue categories."
-    )
-
-    df = history.copy()
-    df = df[df["Predicted_Aspect"] != "Other/Not about scooter"]
-
     summary = df.groupby("Predicted_Aspect").agg(
-        Total_Reviews=("Review_ID","count"),
-        Negative_Reviews=(
+        Total=("Predicted_Aspect", "count"),
+        Negative=(
             "Predicted_Sentiment",
             lambda x: (x == "Negative").sum()
         )
     ).reset_index()
 
     summary["Negative Rate (%)"] = (
-        summary["Negative_Reviews"] / summary["Total_Reviews"] * 100
+        summary["Negative"] / summary["Total"] * 100
     ).round(1)
 
-    summary = summary.sort_values("Negative Rate (%)", ascending=False)
+    left, right = st.columns(2)
 
-    left,right = st.columns(2)
     with left:
         fig = px.bar(
-            summary, x="Predicted_Aspect", y="Total_Reviews",
+            summary,
+            x="Predicted_Aspect",
+            y="Total",
             title="Issue volume",
-            color="Total_Reviews", color_continuous_scale="Blues"
+            color="Total",
+            color_continuous_scale="Blues"
         )
         st.plotly_chart(fig, use_container_width=True)
 
     with right:
         fig = px.bar(
-            summary, x="Predicted_Aspect", y="Negative Rate (%)",
+            summary,
+            x="Predicted_Aspect",
+            y="Negative Rate (%)",
             title="Negative prediction rate",
-            color="Negative Rate (%)", color_continuous_scale="Reds"
+            color="Negative Rate (%)",
+            color_continuous_scale="OrRd"
         )
         st.plotly_chart(fig, use_container_width=True)
 
-    st.markdown("### Pain-point summary")
+    st.markdown("### Issue comparison")
+
     st.dataframe(summary, use_container_width=True)
 
     st.caption(
-        "Negative rates are calculated from model predictions and are exploratory."
+        "These are exploratory model predictions. "
+        "They should not be interpreted as independently verified findings."
     )
 
-# --------------------------------------------------
-# PAGE 6: COMPETITOR ANALYSIS
-# --------------------------------------------------
-elif page == "Competitor Analysis":
-    heading(
-        "Competitor Intelligence",
-        "Compare predicted sentiment across brands represented in the dataset."
+
+# ==================================================
+# PAGE 4: CUSTOMER INSIGHTS
+# ==================================================
+
+elif page == "Customer Insights":
+
+    st.markdown('<div class="section-tag">HISTORICAL CUSTOMER VOICE</div>',
+                unsafe_allow_html=True)
+
+    st.title("Understand the historical customer experience")
+
+    df = history.copy()
+
+    if "Brand" in df.columns:
+
+        brands = sorted(df["Brand"].dropna().unique())
+
+        selected = st.multiselect(
+            "Filter brands",
+            brands,
+            default=[]
+        )
+
+        if selected:
+            df = df[df["Brand"].isin(selected)]
+
+    if "Predicted_Aspect" in df.columns:
+
+        aspects = sorted(df["Predicted_Aspect"].dropna().unique())
+
+        selected_aspects = st.multiselect(
+            "Filter pain points",
+            aspects,
+            default=[]
+        )
+
+        if selected_aspects:
+            df = df[
+                df["Predicted_Aspect"].isin(selected_aspects)
+            ]
+
+    st.write(f"**{len(df):,} historical records selected**")
+
+    st.dataframe(df, use_container_width=True)
+
+    st.download_button(
+        "Download filtered results",
+        df.to_csv(index=False).encode("utf-8"),
+        "Ola_Historical_Insights.csv",
+        "text/csv"
     )
 
-    if "Brand" not in history:
-        st.warning("Brand information is unavailable.")
+    st.caption(
+        "The existing prediction CSV does not include original review text. "
+        "We will add the original review comments in a later data integration step."
+    )
+
+
+# ==================================================
+# PAGE 5: COMPETITORS
+# ==================================================
+
+elif page == "Competitors":
+
+    st.markdown('<div class="section-tag">MARKET INTELLIGENCE</div>',
+                unsafe_allow_html=True)
+
+    st.title("How does Ola compare with competitors?")
+
+    if "Brand" not in history.columns:
+        st.warning("Brand data is unavailable.")
+
     else:
+
         competitor = history.groupby("Brand").agg(
-            Reviews=("Brand","count"),
-            Negative=("Predicted_Sentiment",lambda x: (x=="Negative").sum()),
-            Positive=("Predicted_Sentiment",lambda x: (x=="Positive").sum())
+            Reviews=("Brand", "count"),
+            Negative=(
+                "Predicted_Sentiment",
+                lambda x: (x == "Negative").sum()
+            ),
+            Positive=(
+                "Predicted_Sentiment",
+                lambda x: (x == "Positive").sum()
+            )
         ).reset_index()
 
         competitor["Negative Share (%)"] = (
@@ -511,139 +746,176 @@ elif page == "Competitor Analysis":
         ).round(1)
 
         fig = px.bar(
-            competitor, x="Brand", y="Negative Share (%)",
+            competitor,
+            x="Brand",
+            y="Negative Share (%)",
             color="Negative Share (%)",
             color_continuous_scale="RdYlGn_r",
             title="Predicted negative share by brand"
         )
+
         st.plotly_chart(fig, use_container_width=True)
 
         st.dataframe(competitor, use_container_width=True)
 
         st.warning(
-            "Brand samples may differ in size, platform and composition. "
-            "This is not a representative market-wide satisfaction ranking."
+            "Different brands may have different sample sizes "
+            "and review sources. This is not a representative "
+            "market-wide satisfaction ranking."
         )
 
-# --------------------------------------------------
-# PAGE 7: TRAINING & MODEL LAB
-# --------------------------------------------------
-elif page == "Training & Model Lab":
-    heading(
-        "Training & Model Development",
-        "How the customer review classification prototype was developed and evaluated."
+
+# ==================================================
+# PAGE 6: RESEARCH LAB
+# ==================================================
+
+elif page == "Research Lab":
+
+    st.markdown('<div class="section-tag">MODEL DEVELOPMENT</div>',
+                unsafe_allow_html=True)
+
+    st.title("Inside the Research Lab")
+
+    st.write(
+        "The analytical workflow used to develop the customer "
+        "review classification prototype."
     )
 
-    st.markdown("### Project workflow")
-
     stages = [
-        ("01","Data collection","1,910 review records across 7 brands."),
-        ("02","Label preparation","300 selected records with AI-assisted draft labels."),
-        ("03","Text processing","TF-IDF with unigram and bigram features."),
-        ("04","Model training","LinearSVC for aspect; Logistic Regression for sentiment."),
-        ("05","Evaluation","Group-aware train/test split to reduce group leakage."),
-        ("06","Deployment","Predictions on the historical review dataset.")
+        ("01", "Data collection",
+         "1,910 records covering seven brands."),
+
+        ("02", "Label preparation",
+         "300 selected records with AI-assisted draft labels."),
+
+        ("03", "Text preprocessing",
+         "TF-IDF vectorisation with unigram and bigram features."),
+
+        ("04", "Model development",
+         "LinearSVC for aspect classification and Logistic Regression for sentiment."),
+
+        ("05", "Model evaluation",
+         "Group-aware train/test split to reduce group leakage."),
+
+        ("06", "Prediction",
+         "Models applied to the historical dataset.")
     ]
 
-    for number,title,description in stages:
-        st.markdown(
-            f"""
-            <div class="panel" style="margin-bottom:10px;">
-                <span style="color:#70aaff;font-size:14px;">STEP {number}</span>
-                <h3>{title}</h3>
-                <p>{description}</p>
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
+    for number, title, description in stages:
 
-    st.markdown("### Model evaluation")
+        st.markdown(f"""
+        <div class="feature-card" style="margin-bottom:12px;">
+            <div class="section-tag">STAGE {number}</div>
+            <h3>{title}</h3>
+            <p>{description}</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    st.markdown("### Model performance")
 
     metrics = pd.DataFrame([
-        ["Aspect","LinearSVC",0.477,0.442,0.427],
-        ["Aspect","Logistic Regression",0.440,0.397,0.384],
-        ["Sentiment","LinearSVC",0.881,0.605,0.586],
-        ["Sentiment","Logistic Regression",0.881,0.605,0.590]
+        ["Aspect", "LinearSVC", 0.477, 0.442, 0.427],
+        ["Aspect", "Logistic Regression", 0.440, 0.397, 0.384],
+        ["Sentiment", "LinearSVC", 0.881, 0.605, 0.586],
+        ["Sentiment", "Logistic Regression", 0.881, 0.605, 0.590]
     ], columns=[
-        "Task","Model","Accuracy","Macro Recall","Macro F1"
+        "Task", "Model", "Accuracy", "Macro Recall", "Macro F1"
     ])
 
     st.dataframe(metrics, use_container_width=True)
 
-    st.markdown("### Model limitations")
+    st.markdown("### Research limitations")
 
     st.warning(
-        "The 300 training labels are AI-assisted draft labels, not independent "
-        "human-verified gold-standard annotations. The reported evaluation scores "
-        "measure agreement with those draft labels, not proven real-world accuracy."
+        "The models were evaluated against AI-assisted draft labels, "
+        "not independent human-verified gold-standard annotations."
     )
 
-    st.write(
-        "- Neutral sentiment had very few test examples.\n"
-        "- Software/App had limited training examples.\n"
-        "- Human review and relabelling are needed before operational use.\n"
-        "- Predictions should support, not replace, customer-service judgement."
-    )
+    st.write("""
+    - Neutral sentiment had very few test examples.
+    - Software/App had limited training examples.
+    - Human validation is needed.
+    - The predictions are exploratory.
+    - Model performance does not establish real-world accuracy.
+    """)
 
-# --------------------------------------------------
-# PAGE 8: STRATEGIC RECOMMENDATIONS
-# --------------------------------------------------
-elif page == "Strategic Recommendations":
-    heading(
-        "Strategic Recommendations",
-        "Translate exploratory customer feedback patterns into areas for investigation."
-    )
 
-    recommendations = [
+# ==================================================
+# PAGE 7: RECOMMENDATIONS
+# ==================================================
+
+elif page == "Recommendations":
+
+    st.markdown('<div class="section-tag">BUSINESS ACTION</div>',
+                unsafe_allow_html=True)
+
+    st.title("From customer feedback to business priorities")
+
+    actions = [
         (
-            "01 | Service experience",
-            "Investigate complaint resolution time, service-centre capacity and repeat visits.",
+            "01",
+            "Service experience",
+            "Investigate service turnaround time, complaint resolution and repeat visits.",
             "Service"
         ),
         (
-            "02 | Range and battery",
-            "Study real-world range expectations, charging experience and battery-related complaints.",
+            "02",
+            "Range and battery",
+            "Study real-world range expectations, charging and battery performance.",
             "Range/Battery"
         ),
         (
-            "03 | Product reliability",
-            "Review recurring component failures, quality concerns and reliability feedback.",
+            "03",
+            "Product reliability",
+            "Investigate recurring component and quality concerns.",
             "Build/Reliability"
         ),
         (
-            "04 | Connected experience",
-            "Investigate app stability, connectivity and software update-related friction.",
+            "04",
+            "Connected experience",
+            "Study software bugs, app stability and connectivity issues.",
             "Software/App"
         ),
         (
-            "05 | Value perception",
-            "Understand the relationship between ownership cost, customer expectations and perceived value.",
+            "05",
+            "Value perception",
+            "Understand pricing, ownership costs and perceived value.",
             "Price/Value"
         )
     ]
 
-    for title,description,aspect in recommendations:
-        st.markdown(
-            f"""
-            <div class="panel" style="margin-bottom:12px;">
-                <h3>{title}</h3>
-                <p>{description}</p>
-                <span style="color:#86b7ff;">Related area: {aspect}</span>
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
+    for number, title, description, aspect in actions:
+
+        st.markdown(f"""
+        <div class="feature-card" style="margin-bottom:14px;">
+            <div class="section-tag">PRIORITY AREA {number}</div>
+            <h3>{title}</h3>
+            <p>{description}</p>
+            <span style="color:#318CE7;font-weight:700;">
+                Related category: {aspect}
+            </span>
+        </div>
+        """, unsafe_allow_html=True)
 
     st.info(
-        "These are investigation priorities informed by exploratory model outputs. "
-        "Validate them with human-labelled reviews, customer interviews and operational data."
+        "These are areas for further investigation based on "
+        "exploratory predictions, not confirmed product defects."
     )
 
-# --------------------------------------------------
+
+# ==================================================
 # FOOTER
-# --------------------------------------------------
+# ==================================================
+
 st.divider()
-st.caption(
-    "VOLT AI | Group 9 | Marketing Analytics Using AI | "
-    "Academic research prototype. Predictions require human validation."
-)
+
+st.markdown("""
+<div style="text-align:center;padding:20px;color:#8A98A8;">
+    <b style="color:#183B56;">VOLT AI</b><br>
+    Customer Intelligence Platform | Group 9<br>
+    Marketing Analytics Using AI<br>
+    <span style="font-size:11px;">
+    Academic prototype · Model predictions require human validation
+    </span>
+</div>
+""", unsafe_allow_html=True)
